@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H.E. Paul Simba Arati — Governor, Kisii County</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C8960C;
+    --gold-light: #F0C040;
+    --gold-dark: #8B6508;
+    --red: #BF0A30;
+    --navy: #002868;
+    --white: #FFFFFF;
+    --off-white: #F8F5EE;
+    --dark: #0A0A0A;
+    --grey: #3A3A3A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+  /* ===== TOP BANNER ===== */
+  .top-banner {
+    background: var(--red);
+    text-align: center;
+    padding: 8px 20px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--white);
+    animation: pulse-banner 3s ease-in-out infinite;
+  }
+  @keyframes pulse-banner {
+    0%, 100% { background: var(--red); }
+    50% { background: #9B0822; }
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    position: fixed;
+    top: 34px;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(0, 40, 104, 0.97);
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid var(--gold);
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+  }
+  .nav-logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: var(--gold-light);
+    text-transform: uppercase;
+  }
+  .nav-logo span { color: var(--white); }
+  .nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-cta {
+    background: var(--gold);
+    color: var(--dark) !important;
+    padding: 8px 18px !important;
+    font-size: 12px !important;
+    font-weight: 900 !important;
+    letter-spacing: 2px !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--dark) !important; }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #001845 0%, #002868 40%, #001030 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 120px 80px 80px;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 600px 400px at 70% 50%, rgba(200,150,12,0.12) 0%, transparent 70%),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 60px,
+        rgba(255,255,255,0.015) 60px,
+        rgba(255,255,255,0.015) 61px
+      );
+  }
+  .hero-stars {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: var(--gold-light);
+    border-radius: 50%;
+    animation: twinkle var(--d, 3s) ease-in-out infinite;
+    opacity: var(--o, 0.6);
+  }
+  @keyframes twinkle {
+    0%, 100% { opacity: var(--o, 0.6); transform: scale(1); }
+    50% { opacity: 0.1; transform: scale(0.5); }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .hero-eyebrow::before, .hero-eyebrow::after {
+    content: '';
+    width: 40px;
+    height: 2px;
+    background: var(--gold);
+  }
+  .hero-name {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: clamp(52px, 7vw, 88px);
+    line-height: 0.95;
+    color: var(--white);
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+  }
+  .hero-name .gold { color: var(--gold-light); }
+  .hero-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: clamp(18px, 2.5vw, 28px);
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--white);
+    opacity: 0.75;
+    margin-bottom: 32px;
+    border-left: 4px solid var(--gold);
+    padding-left: 16px;
+  }
+  .hero-tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 3vw, 36px);
+    font-weight: 700;
+    font-style: italic;
+    color: var(--gold-light);
+    margin-bottom: 40px;
+    line-height: 1.3;
+  }
+  .hero-desc {
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 48px;
+    max-width: 520px;
+  }
+  .hero-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--dark);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 18px 40px;
+    text-decoration: none;
+    display: inline-block;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+    transition: all 0.25s;
+    box-shadow: 0 4px 20px rgba(200,150,12,0.4);
+  }
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(200,150,12,0.6);
+  }
+  .btn-secondary {
+    border: 2px solid var(--gold);
+    color: var(--gold-light);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 16px 38px;
+    text-decoration: none;
+    display: inline-block;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+    transition: all 0.25s;
+  }
+  .btn-secondary:hover {
+    background: rgba(200,150,12,0.1);
+    transform: translateY(-2px);
+  }
+
+  /* Hero photo placeholder */
+  .hero-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 45%;
+    height: 95%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    z-index: 1;
+  }
+  .hero-image-inner {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, transparent 0%, rgba(200,150,12,0.05) 40%, rgba(200,150,12,0.1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    color: rgba(200,150,12,0.4);
+    text-align: center;
+    flex-direction: column;
+    gap: 12px;
+    border-left: 1px solid rgba(200,150,12,0.15);
+  }
+  .hero-image-inner .photo-icon {
+    font-size: 64px;
+    opacity: 0.3;
+  }
+
+  /* Diagonal accent bar */
+  .hero-accent-bar {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, var(--red) 0%, var(--gold) 50%, var(--red) 100%);
+  }
+
+  /* ===== STATS BAND ===== */
+  .stats-band {
+    background: var(--gold);
+    padding: 28px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .stat-item {
+    text-align: center;
+  }
+  .stat-number {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 42px;
+    color: var(--dark);
+    line-height: 1;
+  }
+  .stat-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(0,0,0,0.6);
+    margin-top: 4px;
+  }
+  .stat-divider {
+    width: 1px;
+    height: 50px;
+    background: rgba(0,0,0,0.2);
+  }
+
+  /* ===== SECTION BASE ===== */
+  section { padding: 100px 80px; }
+  .section-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    max-width: 60px;
+    height: 2px;
+    background: var(--gold);
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .section-subtitle {
+    font-size: 18px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.6);
+    max-width: 560px;
+    line-height: 1.6;
+    margin-bottom: 60px;
+  }
+
+  /* ===== PROJECTS SECTION ===== */
+  .projects { background: #0E0E0E; }
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 60px;
+  }
+  .project-card {
+    background: #141414;
+    padding: 40px 36px;
+    border-top: 3px solid transparent;
+    transition: all 0.35s ease;
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+  }
+  .project-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(200,150,12,0.05) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.35s;
+  }
+  .project-card:hover {
+    border-top-color: var(--gold);
+    transform: translateY(-4px);
+    background: #1A1A1A;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  }
+  .project-card:hover::before { opacity: 1; }
+  .project-icon {
+    width: 56px;
+    height: 56px;
+    background: rgba(200,150,12,0.12);
+    border: 1px solid rgba(200,150,12,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 24px;
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+  }
+  .project-category {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .project-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--white);
+    margin-bottom: 14px;
+    line-height: 1.2;
+  }
+  .project-desc {
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  .project-badge {
+    display: inline-block;
+    background: rgba(200,150,12,0.15);
+    border: 1px solid rgba(200,150,12,0.4);
+    color: var(--gold-light);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding: 5px 12px;
+    text-transform: uppercase;
+  }
+  .project-badge.red {
+    background: rgba(191,10,48,0.15);
+    border-color: rgba(191,10,48,0.4);
+    color: #FF6B7A;
+  }
+  .project-badge.green {
+    background: rgba(0,180,100,0.15);
+    border-color: rgba(0,180,100,0.4);
+    color: #4DFFB3;
+  }
+
+  /* FEATURED CARD — spans 2 cols */
+  .project-card.featured {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #1A1200 0%, #0D0D0D 100%);
+    border: 1px solid rgba(200,150,12,0.2);
+    border-top: 3px solid var(--gold);
+  }
+  .project-card.featured .project-title { font-size: 30px; }
+
+  /* ===== ACHIEVEMENTS / AWARDS ===== */
+  .awards {
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+  }
+  .awards::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 40px,
+      rgba(255,255,255,0.015) 40px,
+      rgba(255,255,255,0.015) 41px
+    );
+  }
+  .awards-inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .awards-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  .award-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 28px;
+    background: rgba(255,255,255,0.04);
+    border-left: 4px solid var(--gold);
+    transition: all 0.3s;
+  }
+  .award-item:hover {
+    background: rgba(255,255,255,0.07);
+    transform: translateX(4px);
+  }
+  .award-rank {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 48px;
+    color: var(--gold);
+    line-height: 1;
+    min-width: 60px;
+  }
+  .award-text h4 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 6px;
+  }
+  .award-text p {
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.5;
+  }
+  .awards-quote {
+    background: rgba(200,150,12,0.08);
+    border: 1px solid rgba(200,150,12,0.25);
+    padding: 48px;
+    position: relative;
+  }
+  .quote-mark {
+    font-family: 'Playfair Display', serif;
+    font-size: 120px;
+    color: var(--gold);
+    opacity: 0.2;
+    line-height: 1;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+  }
+  .quote-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.5;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 28px;
+  }
+  .quote-source {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .quote-source::before {
+    content: '';
+    width: 30px;
+    height: 2px;
+    background: var(--gold);
+  }
+
+  /* ===== BIOGRAPHY ===== */
+  .biography { background: #0A0A0A; }
+  .bio-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .bio-text p {
+    font-size: 16px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+  .bio-text p strong {
+    color: var(--gold-light);
+    font-weight: 600;
+  }
+  .bio-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .timeline-item {
+    display: flex;
+    gap: 24px;
+    padding-bottom: 32px;
+    position: relative;
+  }
+  .timeline-item:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 44px;
+    bottom: 0;
+    width: 2px;
+    background: rgba(200,150,12,0.2);
+  }
+  .timeline-dot {
+    width: 42px;
+    height: 42px;
+    background: rgba(200,150,12,0.12);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+    z-index: 1;
+  }
+  .timeline-content h4 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .timeline-year {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .timeline-content p {
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.5;
+  }
+
+  /* ===== VISION SECTION ===== */
+  .vision {
+    background: linear-gradient(135deg, #0A0A0A 0%, #001030 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .vision::before {
+    content: 'KISII';
+    position: absolute;
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 280px;
+    color: rgba(200,150,12,0.03);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    pointer-events: none;
+    letter-spacing: -10px;
+  }
+  .vision-content { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; }
+  .vision .section-label { justify-content: center; }
+  .vision .section-label::after { display: none; }
+  .vision .section-label::before {
+    content: '';
+    flex: 1;
+    max-width: 60px;
+    height: 2px;
+    background: var(--gold);
+  }
+  .vision-manifesto {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 900;
+    font-style: italic;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 32px;
+  }
+  .vision-manifesto .accent { color: var(--gold-light); }
+  .vision-pillars {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+  }
+  .vision-pillar {
+    background: rgba(200,150,12,0.1);
+    border: 1px solid rgba(200,150,12,0.3);
+    color: var(--gold-light);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 10px 24px;
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--dark);
+    border-top: 3px solid var(--gold);
+    padding: 60px 80px 40px;
+  }
+  .footer-inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 48px;
+  }
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 28px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 16px;
+  }
+  .footer-brand span { color: var(--white); }
+  .footer-tagline {
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+  .footer-col h5 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+  .footer-col a, .footer-col p {
+    display: block;
+    font-size: 14px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    line-height: 2.2;
+    transition: color 0.2s;
+  }
+  .footer-col a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer-bottom p {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.3);
+    text-transform: uppercase;
+  }
+  .footer-seal {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+  .footer-seal::before {
+    content: '★';
+    font-size: 16px;
+  }
+
+  /* ===== ANIMATIONS ===== */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== SCROLLBAR ===== */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--dark); }
+  ::-webkit-scrollbar-thumb { background: var(--gold-dark); }
+  ::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+  @media (max-width: 900px) {
+    section { padding: 70px 24px; }
+    nav { padding: 0 20px; }
+    .nav-links { display: none; }
+    .hero { padding: 120px 24px 60px; }
+    .hero-image { display: none; }
+    .stats-band { padding: 24px; }
+    .projects-grid { grid-template-columns: 1fr; }
+    .project-card.featured { grid-column: span 1; }
+    .awards-inner { grid-template-columns: 1fr; }
+    .bio-inner { grid-template-columns: 1fr; }
+    .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+    .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BANNER -->
+<div class="top-banner">🏆 Ranked #1 Best-Performing Governor — Politrack Africa 2025 Survey &nbsp;|&nbsp; Kisii County: Rising, Building, Delivering</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">H.E. <span>Simba Arati</span></div>
+  <ul class="nav-links">
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#biography">Biography</a></li>
+    <li><a href="#vision">Vision 2027</a></li>
+    <li><a href="#contact" class="nav-cta">Contact Office</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-stars" id="stars"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">His Excellency &nbsp; · &nbsp; Kisii County Governor</div>
+    <h1 class="hero-name">
+      Paul<br><span class="gold">Simba</span><br>Arati
+    </h1>
+    <div class="hero-title">Governor — Kisii County, Kenya</div>
+    <div class="hero-tagline">"Transforming Kisii.<br>Delivering for the People."</div>
+    <p class="hero-desc">
+      Under H.E. Paul Simba Arati, Kisii County is experiencing its boldest era of transformation — modern infrastructure, universal healthcare, economic empowerment, and accountable governance for 1.3 million residents.
+    </p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#achievements" class="btn-secondary">Key Achievements</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <div class="hero-image-inner">
+      <div class="photo-icon">📸</div>
+      <div>GOVERNOR'S PHOTO<br>INSERT HERE</div>
+    </div>
+  </div>
+
+  <div class="hero-accent-bar"></div>
+</section>
+
+<!-- STATS BAND -->
+<div class="stats-band">
+  <div class="stat-item">
+    <div class="stat-number">#1</div>
+    <div class="stat-label">Best Governor 2025</div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div class="stat-number">65%</div>
+    <div class="stat-label">Approval Rating</div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div class="stat-number">1.3M</div>
+    <div class="stat-label">Residents Served</div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div class="stat-number">KES 13.8B</div>
+    <div class="stat-label">County Budget</div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div class="stat-number">47</div>
+    <div class="stat-label">Wards Served</div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="section-label">Flagship Developments</div>
+  <h2 class="section-title">Projects & <span style="color:var(--gold)">Deliverables</span></h2>
+  <p class="section-subtitle">Tangible investments transforming every ward in Kisii County — from hospitals to roads, agriculture to governance.</p>
+
+  <div class="projects-grid">
+
+    <!-- FEATURED -->
+    <div class="project-card featured fade-up">
+      <div class="project-icon">🏥</div>
+      <div class="project-category">Healthcare Infrastructure</div>
+      <div class="project-title">Kisii Teaching & Referral Hospital — Mother & Child Wing</div>
+      <div class="project-desc">Construction of a state-of-the-art 300-bed Mother and Child Wing at Kisii Teaching and Referral Hospital, dramatically expanding specialised maternal and paediatric healthcare services for the entire region. This is the largest healthcare infrastructure project in the county's history.</div>
+      <span class="project-badge green">Under Construction</span>
+      &nbsp;
+      <span class="project-badge">300 Beds</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">🦠</div>
+      <div class="project-category">Healthcare</div>
+      <div class="project-title">KES 620M Cancer Treatment Centre</div>
+      <div class="project-desc">Kisii County's first dedicated cancer centre, allocated KES 620 million in the 2023/24 budget to provide oncology services locally and reduce the burden on national referral hospitals.</div>
+      <span class="project-badge red">Major Priority</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">🛣️</div>
+      <div class="project-category">Infrastructure</div>
+      <div class="project-title">Kisii Town Modernisation & Facelift</div>
+      <div class="project-desc">Major urban renewal including construction of modern bus parks, new street lighting, pedestrian walkways, and upgraded drainage systems to decongest and modernise the county capital.</div>
+      <span class="project-badge green">Delivered</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">🚜</div>
+      <div class="project-category">Roads & Infrastructure</div>
+      <div class="project-title">Multi-Million Road Construction Equipment Fleet</div>
+      <div class="project-desc">Commissioned at Gusii Stadium, this fleet enables the county to build and maintain roads across all wards without expensive private contractors — a bold shift to self-reliant service delivery.</div>
+      <span class="project-badge green">Commissioned</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">🥑</div>
+      <div class="project-category">Agriculture & Economy</div>
+      <div class="project-title">Avocado Oil Processing Plant</div>
+      <div class="project-desc">Commissioned in April 2023 to anchor Kisii's agri-economy, add value to the county's avocado harvest, and provide consistent income to thousands of small-scale farmers across the region.</div>
+      <span class="project-badge green">Operational</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">💊</div>
+      <div class="project-category">Health Governance</div>
+      <div class="project-title">Medical Monitoring & Drug Tracking System</div>
+      <div class="project-desc">A new digital system to track medical supplies across all facilities, curbing drug theft and mismanagement, ensuring medicines reach patients reliably throughout the county.</div>
+      <span class="project-badge green">Live</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">🎓</div>
+      <div class="project-category">Education</div>
+      <div class="project-title">County Bursary Fund Relaunch</div>
+      <div class="project-desc">Re-launched with strengthened accountability structures to support students from financially disadvantaged families across all sub-counties, expanding access to secondary and tertiary education.</div>
+      <span class="project-badge green">Operational</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">🌾</div>
+      <div class="project-category">Agriculture</div>
+      <div class="project-title">Subsidised Farm Inputs Programme</div>
+      <div class="project-desc">Supporting farmers with subsidised inputs, extension services, and value chain development for coffee, bananas, and dairy — targeting food security and boosted household incomes across all wards.</div>
+      <span class="project-badge">Active Programme</span>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-icon">🏗️</div>
+      <div class="project-category">Healthcare Facilities</div>
+      <div class="project-title">County Health Facilities Upgrade</div>
+      <div class="project-desc">Systematic upgrading of dispensaries and health centres throughout the county, including essential medicine supply chains and human resource capacity building to deliver quality care at every level.</div>
+      <span class="project-badge">Rolling Programme</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="awards" id="achievements">
+  <div class="awards-inner">
+    <div>
+      <div class="section-label">Recognition & Impact</div>
+      <h2 class="section-title">Key <span style="color:var(--gold)">Achievements</span></h2>
+      <p class="section-subtitle" style="margin-bottom:40px">Independently verified milestones that define Arati's governance record.</p>
+
+      <div class="awards-list">
+        <div class="award-item fade-up">
+          <div class="award-rank">#1</div>
+          <div class="award-text">
+            <h4>Best-Performing Governor — Kenya 2025</h4>
+            <p>Ranked first nationwide by Politrack Africa's 2025 Governor Survey with a 65% approval rating, recognised for healthcare expansion, road infrastructure, and consistent service delivery across Kisii County.</p>
+          </div>
+        </div>
+
+        <div class="award-item fade-up">
+          <div class="award-rank">65%</div>
+          <div class="award-text">
+            <h4>Public Approval Rating</h4>
+            <p>An approval rating of 65% — among the highest recorded for any sitting Kenyan county governor — reflecting strong public confidence in the administration's transparency and delivery.</p>
+          </div>
+        </div>
+
+        <div class="award-item fade-up">
+          <div class="award-rank">KES 13.8B</div>
+          <div class="award-text">
+            <h4>Ambitious County Budget 2023/24</h4>
+            <p>Unveiled a KES 13.8 billion development budget with a KES 650 million local revenue target, signalling a shift toward financial self-reliance and prioritised capital investment.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="awards-quote fade-up">
+      <div class="quote-mark">"</div>
+      <div class="quote-text">
+        Simba Arati topped the 2025 Politrack Africa survey — recognised for excellence in healthcare expansion and road infrastructure across Kisii County.
+      </div>
+      <div class="quote-source">Politrack Africa Governor Survey, 2025</div>
+    </div>
+  </div>
+</section>
+
+<!-- BIOGRAPHY -->
+<section class="biography" id="biography">
+  <div class="section-label">About the Governor</div>
+  <h2 class="section-title">H.E. Paul <span style="color:var(--gold)">Simba Arati</span></h2>
+
+  <div class="bio-inner">
+    <div class="bio-text">
+      <p>
+        <strong>Born on 28th November 1981 in Kisii County</strong>, H.E. Paul Simba Arati is a dedicated public servant whose life has been defined by a relentless commitment to community development and inclusive growth.
+      </p>
+      <p>
+        He began his academic journey at Suneka High School, followed by tourism management studies at Kenya Polytechnic. A thirst for international perspective took him to <strong>Guangzhou University in China</strong> (Business Management, 2004–2006), and later to <strong>Jaramogi Oginga Odinga University</strong>, where he earned a Master's degree in International Relations.
+      </p>
+      <p>
+        His political ascent began with his election as <strong>Member of Parliament for Dagoretti North Constituency</strong> in 2013 — a seat he held for two terms, championing youth empowerment, education access, and healthcare improvements in Nairobi's heartland.
+      </p>
+      <p>
+        In 2022, the people of Kisii gave him a <strong>resounding mandate with 270,928 votes</strong> to lead the county as Governor. Under his CIDP 2023–2027 development framework, Kisii is witnessing its most ambitious infrastructure, healthcare, and economic transformation in decades.
+      </p>
+    </div>
+
+    <div class="bio-timeline">
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">🏫</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1996 – 1999</div>
+          <h4>Suneka High School</h4>
+          <p>Secondary education in his home county of Kisii.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">✈️</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2004 – 2006</div>
+          <h4>Guangzhou University, China</h4>
+          <p>Bachelor's in Business Management — building international perspective.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">🏛️</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2013 – 2022</div>
+          <h4>MP, Dagoretti North — Two Terms</h4>
+          <p>National leadership, championing youth, education & healthcare in Nairobi.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">🎓</div>
+        <div class="timeline-content">
+          <div class="timeline-year">Post-2013</div>
+          <h4>Master's — International Relations</h4>
+          <p>Jaramogi Oginga Odinga University of Science & Technology, Kisumu.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot">⭐</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2022 – Present</div>
+          <h4>Governor, Kisii County</h4>
+          <p>Elected with 270,928 votes. Ranked Kenya's #1 Governor in 2025.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="vision" id="vision">
+  <div class="vision-content">
+    <div class="section-label">Manifesto & CIDP 2023–2027</div>
+    <div class="vision-manifesto">
+      "A <span class="accent">Transformed Kisii</span> — Prosperous, Healthy, and Built for the Next Generation."
+    </div>
+    <p class="section-subtitle" style="margin: 0 auto 40px; text-align:center;">
+      Every project, every budget line, every policy decision is anchored in one mission: improving lives across all 47 wards of Kisii County.
+    </p>
+    <div class="vision-pillars">
+      <div class="vision-pillar">Healthcare for All</div>
+      <div class="vision-pillar">Roads to Prosperity</div>
+      <div class="vision-pillar">Agricultural Value Chains</div>
+      <div class="vision-pillar">Education Access</div>
+      <div class="vision-pillar">Accountable Governance</div>
+      <div class="vision-pillar">Economic Empowerment</div>
+      <div class="vision-pillar">Urban Modernisation</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">H.E. <span>Simba Arati</span></div>
+      <p class="footer-tagline">
+        Office of the Governor<br>
+        County Government of Kisii<br>
+        Kisii Town, Kenya
+      </p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#biography">Biography</a>
+      <a href="#vision">Vision 2027</a>
+    </div>
+    <div class="footer-col">
+      <h5>Official Contact</h5>
+      <p>Kisii County Government</p>
+      <p>Kisii Town, Kenya</p>
+      <a href="https://kisii.go.ke" target="_blank">kisii.go.ke</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Office of H.E. Paul Simba Arati — Governor, Kisii County</p>
+    <div class="footer-seal">Official Governor's Website</div>
+  </div>
+</footer>
+
+<script>
+  // Generate stars
+  const starsContainer = document.getElementById('stars');
+  for (let i = 0; i < 80; i++) {
+    const star = document.createElement('div');
+    star.className = 'star';
+    star.style.cssText = `
+      left: ${Math.random() * 100}%;
+      top: ${Math.random() * 100}%;
+      --d: ${2 + Math.random() * 4}s;
+      --o: ${0.2 + Math.random() * 0.7};
+      animation-delay: ${Math.random() * 4}s;
+    `;
+    starsContainer.appendChild(star);
+  }
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Counter animation for stats band
+  function animateCounter(el, target, suffix = '') {
+    let current = 0;
+    const increment = target / 60;
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      el.textContent = Math.floor(current).toLocaleString() + suffix;
+    }, 20);
+  }
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
